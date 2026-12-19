@@ -171,7 +171,7 @@
       }
 
       alertBox.className = 'form-alert success';
-      alertBox.textContent = 'Validation passed! Connect this form to your backend API, Formspree, or EmailJS endpoint to receive live enquiries.';
+      alertBox.textContent = 'Validation passed!.';
       form.reset();
     });
   }
