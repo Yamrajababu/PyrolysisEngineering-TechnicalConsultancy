@@ -45,7 +45,7 @@
     `).join('');
   }
 
-  // Populate Featured Services (Home - first 8)
+  // Populate Featured Services (Home - first 4)
   const featuredServices = document.getElementById('featured-services-grid');
   if (featuredServices && data) {
     featuredServices.innerHTML = data.services.slice(0, 4).map(s => `
@@ -112,7 +112,7 @@
   // Populate Lifecycle Timeline
   const lifecycleGrid = document.getElementById('lifecycle-grid');
   if (lifecycleGrid && data) {
-    lifecycleGrid.innerHTML = data.lifecycle.map(st => `
+    lifecycleGrid.innerHTML = data.lifecycle.slice(0, 3).map(st => `
       <div class="card-soft">
         <span class="service-num">STAGE ${st.step}</span>
         <h3 style="margin-top:0.4rem;font-size:1.05rem;">${st.title}</h3>
