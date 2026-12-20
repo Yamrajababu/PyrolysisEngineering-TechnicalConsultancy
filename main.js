@@ -121,8 +121,8 @@
     `).join('');
   }
 
-  // Populate Lifecycle Timeline
-  const lifecycleGrid = document.getElementById('featured-lifecycle-grid');
+  // Featured Populate Lifecycle Timeline (0-3)
+  const featuredLifecycleGrid = document.getElementById('featured-lifecycle-grid');
   if (featuredLifecycleGrid && data) {
     lifecycleGrid.innerHTML = data.lifecycle.map(st => `
       <div class="card-soft">
