@@ -171,7 +171,7 @@
       }
 
       alertBox.className = 'form-alert success';
-      alertBox.textContent = 'Validation passed!.';
+      alertBox.textContent = ' Successfully Submitted .';
       form.reset();
     });
   }
