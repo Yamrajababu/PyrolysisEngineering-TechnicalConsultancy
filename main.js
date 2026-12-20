@@ -121,6 +121,18 @@
     `).join('');
   }
 
+  // Populate Lifecycle Timeline
+  const lifecycleGrid = document.getElementById('featured-lifecycle-grid');
+  if (featuredLifecycleGrid && data) {
+    lifecycleGrid.innerHTML = data.lifecycle.map(st => `
+      <div class="card-soft">
+        <span class="service-num">STAGE ${st.step}</span>
+        <h3 style="margin-top:0.4rem;font-size:1.05rem;">${st.title}</h3>
+        <p style="font-size:0.88rem;color:rgba(38,55,70,0.82);margin:0.4rem 0 0;">${st.description}</p>
+      </div>
+    `).join('');
+  }
+
   // Populate Pillars
   const pillarsGrid = document.getElementById('pillars-grid');
   if (pillarsGrid && data) {
