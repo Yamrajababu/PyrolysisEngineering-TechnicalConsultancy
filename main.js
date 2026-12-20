@@ -124,7 +124,7 @@
   // Featured Populate Lifecycle Timeline (0-3)
   const featuredLifecycleGrid = document.getElementById('featured-lifecycle-grid');
   if (featuredLifecycleGrid && data) {
-    lifecycleGrid.innerHTML = data.lifecycle.map(st => `
+    featuredLifecycleGrid.innerHTML = data.lifecycle.map(st => `
       <div class="card-soft">
         <span class="service-num">STAGE ${st.step}</span>
         <h3 style="margin-top:0.4rem;font-size:1.05rem;">${st.title}</h3>
